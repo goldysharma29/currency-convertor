@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5d6e2 0%, #c9e4f6 50%, #f6f6d0 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 1rem;
+}
+
+/* Container styling */
+.container {
+  background-color: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 90vw;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(175, 77, 152, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+/* Form */
+form {
+  margin: 2rem 0;
+}
+
+/* Dropdown container */
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* Icon in dropdown */
+.dropdown i {
+  font-size: 1.8rem;
+  color: #af4d98;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.dropdown i:hover {
+  color: #7a3163;
+}
+
+/* Select container to hold flag and select side by side */
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* space between flag and select */
+  border: 1.5px solid #d8cfc7;
+  border-radius: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  width: 7rem;
+  background-color: #faf3f7;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.select-container:hover {
+  border-color: #af4d98;
+  background-color: #ffe6f0;
+}
+
+/* Flag image */
+.select-container img {
+  max-width: 2.4rem;
+  border-radius: 0.3rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Select dropdown styles */
+.select-container select {
+  flex-grow: 1;
+  font-size: 1rem;
+  border: none;
+  background: transparent;
+  color: #333;
+  cursor: pointer;
+  padding: 0.2rem 0 0.2rem 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding-right: 1.5rem; /* space for dropdown arrow */
+}
+
+/* Inputs, selects, and buttons */
+form select,
+form input[type="number"],
+form button {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.75rem;
+  font-size: 1.1rem;
+  padding: 0.7rem 1rem;
+  margin-top: 1.2rem;
+  box-shadow: 0 0 10px rgba(175, 77, 152, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+form select:hover,
+form input[type="number"]:hover {
+  box-shadow: 0 0 18px rgba(175, 77, 152, 0.3);
+}
+
+/* Submit button */
+form button {
+  height: 3.5rem;
+  background-color: #af4d98;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(175, 77, 152, 0.4);
+}
+
+form button:hover {
+  background-color: #912f6e;
+  box-shadow: 0 6px 20px rgba(175, 77, 152, 0.7);
+}
+
+/* Message box */
+.msg {
+  margin: 2rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #af4d98;
+  min-height: 1.5rem;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .container {
+    width: 400px;
+  }
+  .dropdown {
+    gap: 2rem;
+  }
+  .select-container {
+    width: 8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0.5rem;
+  }
+  .container {
+    width: 95vw;
+    padding: 1.5rem 1rem;
+    min-height: auto;
+  }
+  form button {
+    height: 3rem;
+    font-size: 1rem;
+  }
+  .select-container {
+    width: 6rem;
+  }
+}
+
+.signature {
+  text-align: center;
+  margin-top: 3rem;
+  font-family: 'Pacifico', cursive;
+  font-size: 1.2rem;
+  color: #555;
+  opacity: 0.7;
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 0.7; transform: translateY(0); }
+}
